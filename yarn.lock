@@ -384,8 +384,8 @@ __metadata:
   linkType: hard
 
 "@next/mdx@npm:^15.0.1":
-  version: 15.1.4
-  resolution: "@next/mdx@npm:15.1.4"
+  version: 15.5.31
+  resolution: "@next/mdx@npm:15.5.31"
   dependencies:
     source-map: "npm:^0.7.0"
   peerDependencies:
@@ -396,7 +396,7 @@ __metadata:
       optional: true
     "@mdx-js/react":
       optional: true
-  checksum: 10c0/8df763d003f607474a740c4b68b1b11d32cf42dbe0fbac3cb73e89277d941283b7a05540856ee3ca84241ccc1aaa740fc26ed8a06af8655bcd9c7b2d81056a85
+  checksum: 10c0/32dc106178bfebb2a4dd65a64eddc1aba66ada6493dbfccf49df4fed88f0bad70c75be3f91d71557b27631b213a51f8adce62e809eff73186d42c2dacb87b410
   languageName: node
   linkType: hard
 
